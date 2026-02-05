@@ -1,0 +1,12 @@
+{
+  "name": "simple-app",
+  "version": "1.0.0",
+  "description": "Package sorting logic for robotic automation",
+  "main": "src/sort.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
